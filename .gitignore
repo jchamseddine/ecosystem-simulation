@@ -1,0 +1,19 @@
+# Compiled files
+*.o
+*.out
+tests_ecosys
+tests_ecosys2
+ecosys
+
+# Editor files
+*~
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
